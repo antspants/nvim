@@ -28,6 +28,10 @@ return {
         name = "ufo",
         url = "postgresql://postgres:postgres@localhost:5432/ufo?sslmode=disable",
       },
+      {
+        name = "zzz-develop",
+        url = "postgresql://postgres:postgres@localhost:5432/beds_development?sslmode=disable",
+      },
     }
   end,
 }
