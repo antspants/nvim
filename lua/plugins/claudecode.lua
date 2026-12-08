@@ -1,5 +1,6 @@
 return {
   "coder/claudecode.nvim",
+  opts = {},
   keys = {
     -- Terminal-mode toggle: <leader> would just be typed into the CLI
     { "<A-c>", "<cmd>ClaudeCode<cr>", mode = "t", desc = "Toggle Claude" },
